@@ -6,7 +6,7 @@ Modelado de una red empresarial con servicios de videollamada y gestión de inci
 
 ## Prueba rápida en Debian 13
 
-Con los paquetes `build-essential`, `pkg-config`, `libns3-dev` y `libgsl-dev`, ejecuta `sh probar.sh` desde la raíz. El script compila en un directorio temporal y comprueba una videollamada y un puesto de incidencias por separado.
+Con los paquetes `build-essential`, `pkg-config`, `libns3-dev`, `libgsl-dev` y `libsqlite3-dev`, ejecuta `sh probar.sh` desde la raíz. El script compila en un directorio temporal y comprueba una videollamada y un puesto de incidencias por separado.
 
 En la ejecución de referencia con ns-3.43 y 20 Mbps se recibieron los 4939 paquetes de subida y los 4876 de bajada. El cliente HTTP completó 30 páginas de 30 solicitudes, con un percentil 95 de 130,56 ms hasta el primer byte. Estas cifras corresponden al escenario simulado.
 

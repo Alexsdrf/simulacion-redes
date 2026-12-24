@@ -15,5 +15,5 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          apt-get install -y --no-install-recommends build-essential pkg-config libns3-dev libgsl-dev
+          apt-get install -y --no-install-recommends build-essential pkg-config libns3-dev libgsl-dev libsqlite3-dev
           sh probar.sh
