@@ -1,0 +1,19 @@
+name: Comprobaciones
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    container: debian:trixie-slim
+    steps:
+      - run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git ca-certificates
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          apt-get install -y --no-install-recommends build-essential pkg-config libns3-dev libgsl-dev
+          sh probar.sh
